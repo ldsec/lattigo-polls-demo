@@ -1,3 +1,7 @@
+> [!WARNING]
+> **This repository is archived and no longer maintained.**
+> It is kept read-only for reference. No issues or pull requests will be accepted.
+
 # Lattigo-polls-demo
 
 This is a demo program for the [Lattigo](https://github.com/ldsec/lattigo) homomorphic encryption library.
